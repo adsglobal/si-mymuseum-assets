@@ -1,3 +1,34 @@
+## Version 1.2.7 — Sep 29, 2026
+
+### New
+
+* **Ask myMuseum** — how-to answers and FAQs inside the app, and they work offline. Find it under **Settings → Help → Ask myMuseum**.
+* **Suggested Entries** — on a working day with nothing logged yet, **My Canvas List** offers the logs from your last three working days. Accept or dismiss each one without opening the form. Switch it on under **Settings → Personalization → Timesheet**.
+* **Cancel Leave & Work** — if you start your day on a day you booked as leave, you can give up the leave and work instead. This does not withdraw your leave request, so tell your approver separately.
+* **Achievements** and **Statistics** tabs on the **Staff Info-Board** — punctuality and attendance leaderboards, plus late arrivals, absences, lock-outs and where the hours went.
+* **People on leave** view in the **Leave Calendar** — the year's leave by person, type, department and month, including who took none.
+* Staff attendance records now show timesheet hours, lock-outs and an arrival trend, with a button to chat with that person on Microsoft Teams.
+* Staff exempt from the attendance check are no longer locked out for missing days, and their profile says so.
+  
+### Fixed
+
+* Timesheet entries saved twice when the connection dropped while saving.
+* Changes that failed to upload on a poor connection staying stuck for good. They now retry once you are back online.
+* Signing out — including being signed out automatically — discarding changes that had not uploaded yet. They are kept now and upload the next time you sign in, and **Sign Out** tells you how many are waiting.
+* Being locked out over hours you had actually logged, and staying locked on the timesheet after an unlock request was approved.
+* **Start My Day**, the **Voice Assistant** and auto-open clock-in letting you clock in on a rest day or a leave day.
+* Being offered a new timesheet entry for today while on leave, only for it to be refused. The app now explains why and offers to cancel your leave.
+* The app showing **No Internet Connection**, or starting in offline mode, on a connection that was working.
+* A "no access" screen or an empty home screen after the phone had been asleep for a while.
+* The **Staff Info-Board**, **Leave Calendar** and day summary showing no records for some staff.
+* Requests still pending approval showing as Approved in **Approvals** and **My Requests**.
+* Attachments that had not uploaded yet going missing after an app update on iPhone.
+  
+### Improved
+
+* **Notifications** refresh as soon as you open them, and marking one as read reaches your other devices straight away.
+* The **Voice Assistant** waits longer while you pause to think.
+* Your day and timesheet records load faster, especially on a slow connection.
 
 ## Version 1.2.6 — Aug 21, 2026
 
