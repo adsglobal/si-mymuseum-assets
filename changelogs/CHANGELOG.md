@@ -1,3 +1,45 @@
+
+## Version 1.2.8 — Nov 4, 2026
+
+### New
+
+* **Duplicate a claim** — swipe a claim on **Staff Claim** and tap **Duplicate**, or tap the copy icon while editing one. A new claim opens with the details filled in; you add the receipt no., date and photo for the new receipt.
+* **Check Photo** — photos you attach to a claim open full screen first, so you can keep each one or remove a blurry or wrong one before saving.
+* **Storage & Files** now shows how much space the whole app takes on your phone, matching your phone's own Settings, split into App, Records, Attachments, Cache and Other data.
+* **Clear Cache** in **Storage & Files** — frees space taken by temporary files and saved images. Nothing you entered is removed.
+* Choose which tabs appear on the **Staff Info-Board** under **Setting → Show in tab bar**. **Setting** itself always stays.
+* **Voice Assistant** — clock in and out by talking. Tap the voice button on home and it tells you where your day stands and offers the next step; most of the time one word is enough, like "Yes", "Not yet" or a place name. You can also ask "How many hours today?" or "Am I late?". Turn it on under **Settings → Voice Assistant** after a one-time download. It works offline and your voice never leaves the phone.
+* **Voice Guide** under **Settings → Voice Assistant** — example conversations, the answers it understands, and what you can ask.
+* Choose the assistant's voice from ten natural voices under **Settings → Voice Assistant → Voice**. Tap one to hear it.
+
+### Fixed
+
+* The cards on the home screen disappearing after the app had been in the background for a while, until it was restarted.
+* Being signed out when opening the app on a weak connection after the phone had been asleep.
+* A red banner saying the service was unavailable while the app was working normally on a slow connection. The banner now only appears when you really have no internet.
+* **Remove Downloaded Attachments** in **Storage & Files** not freeing the space, and skipping attachments you had downloaded to view.
+* The claims total on **Staff Claim** counting rejected and cancelled claims. They are shown separately now as "not counted".
+* Announcements and alerts not arriving after the app was reinstalled.
+* Reviewers no longer stop getting unlock request alerts after signing in on a weak connection.
+* The unread count in **Inbox** flickering while it updated.
+* Changes made on the server not showing after pulling to refresh, until you signed out and in again.
+* Missing days older than two months not being found, so they could not be resolved.
+* The voice assistant letting you clock in on a leave day, a rest day, or while you were locked out by missing days.
+
+### Improved
+
+* **Ask myMuseum** is now a step-by-step walkthrough of the app, under **Settings → Help → Ask myMuseum**. It stays up to date without an app update, and the last copy you opened still works offline.
+* The balance card on **Staff Claim** — one year at a time (tap the year to change it or choose all years), a colour bar by status, and a count for each status. Tap a status to show only those claims.
+* **Inbox** opens instantly and stays smooth while new notifications come in.
+* **Storage & Files** redesigned, with sizes shown the same way as your phone's Settings.
+* The **Staff Info-Board** **Setting** tab reorganised: tab choices first, working hours last. Working hours show one country at a time, and the lunch break is set in one step.
+* The **Staff Info-Board** tab bar now has the same glass look as the main tab bar.
+* A more secure way of keeping you signed in. If the app asks you to sign in once after updating, that is expected and will not happen again.
+* **Attendance History** redesigned — Late arrivals, Left early, On leave and On time at the top, each opening its days. Each day shows your times, where you clocked in and out, and opens a detail view with your hours, timesheet and work breakdown, and a button to that day's timesheet. Filter by month with the icon at the top; the title shows how many records you are looking at.
+* Signing out now clears everything from the phone, so the next person to sign in starts fresh.
+* If your account is deactivated, the app tells you, signs you out and clears your data, then returns to the sign-in screen.
+* The app is smaller to download and install.
+
 ## Version 1.2.7 — Sep 29, 2026
 
 ### New
