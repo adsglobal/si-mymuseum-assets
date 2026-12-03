@@ -1,4 +1,13 @@
 
+## Version 1.2.9 — Decv 3, 2026
+
+### New
+
+* **Meet Log Assistant**: ask about your Support and ITS logs in a chat, by typing or by voice. Turn it on in Settings > Experimental.*
+* **Public Holidays** for Malaysia and Cambodia, in Settings > Calendar.
+*Compact mode for shorter forms, in Settings > Forms.*
+*Bug fixes and improvements.*
+
 ## Version 1.2.8 — Nov 4, 2026
 
 ### New
