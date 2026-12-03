@@ -1,5 +1,5 @@
 
-## Version 1.2.9 — Decv 3, 2026
+## Version 1.2.9 — Dec 3, 2026
 
 ### New
 
